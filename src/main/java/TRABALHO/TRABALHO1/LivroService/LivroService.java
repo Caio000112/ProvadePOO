@@ -2,6 +2,7 @@ package TRABALHO.TRABALHO1.LivroService;
 
 import TRABALHO.TRABALHO1.Entity.LivroEntity;
 import TRABALHO.TRABALHO1.Repository.LivroRepository;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -9,7 +10,7 @@ import java.util.Optional;
 
 @Service
 public class LivroService {
-
+    @Autowired
     private LivroRepository repository;
 
     public LivroEntity create (LivroEntity livro){
